@@ -1,0 +1,22 @@
+# Google OAuth secrets
+credentials.json
+Credentials.json
+token.json
+token.pickle
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+
+
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.db
+file_index.json
